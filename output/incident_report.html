@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Security Incident Detection Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background: #f4f6f8; }
+        h1 { color: #1a237e; }
+        .summary { display: flex; gap: 16px; margin-bottom: 20px; }
+        .card { background: #fff; padding: 14px 22px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; font-size: 14px; }
+        th { background: #1a237e; color: #fff; }
+    </style>
+</head>
+<body>
+    <h1>Security Incident Detection & Analysis Report</h1>
+    <p><strong>Generated on:</strong> 2026-12-25 19:22:47 | <strong>Total Incidents:</strong> 3</p>
+    <div class="summary">
+        <div class="card"><strong>CRITICAL:</strong> 1</div>
+        <div class="card"><strong>HIGH:</strong> 2</div>
+        <div class="card"><strong>MEDIUM:</strong> 0</div>
+        <div class="card"><strong>LOW:</strong> 0</div>
+    </div>
+    <table>
+        <tr>
+            <th>Timestamp</th>
+            <th>Source</th>
+            <th>Incident Type</th>
+            <th>Severity</th>
+            <th>Details</th>
+            <th>Recommended Mitigation</th>
+        </tr>
+        
+        <tr>
+            <td>2026-12-25 10:05:05</td>
+            <td>Auth Log</td>
+            <td>Brute Force Attack</td>
+            <td style="color:#f57c00; font-weight:bold;">HIGH</td>
+            <td>Multiple failed logins (3+) from IP 10.0.0.45</td>
+            <td>Block IP 10.0.0.45 on firewall, enforce account lockout, and enable MFA.</td>
+        </tr>
+        <tr>
+            <td>2026-12-25 10:10:22</td>
+            <td>System Log</td>
+            <td>Unauthorized Access</td>
+            <td style="color:#f57c00; font-weight:bold;">HIGH</td>
+            <td>2026-12-25 10:10:22 UNAUTHORIZED_ACCESS Endpoint '/etc/shadow' accessed by 10.0.0.99</td>
+            <td>Review RBAC permissions, apply least privilege, and audit user session.</td>
+        </tr>
+        <tr>
+            <td>2026-12-25 10:15:40</td>
+            <td>EDR/IDS</td>
+            <td>Malware Behavior</td>
+            <td style="color:#d32f2f; font-weight:bold;">CRITICAL</td>
+            <td>2026-12-25 10:15:40 MALWARE_ALERT Suspicious executable 'payload.exe' detected on host WIN-01</td>
+            <td>Quarantine affected host immediately, run full AV scan, and collect forensic artifacts.</td>
+        </tr>
+    </table>
+</body>
+</html>

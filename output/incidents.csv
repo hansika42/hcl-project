@@ -1,0 +1,4 @@
+timestamp,source,type,severity,details,mitigation
+2026-12-25 10:05:05,Auth Log,Brute Force Attack,HIGH,Multiple failed logins (3+) from IP 10.0.0.45,"Block IP 10.0.0.45 on firewall, enforce account lockout, and enable MFA."
+2026-12-25 10:10:22,System Log,Unauthorized Access,HIGH,2026-12-25 10:10:22 UNAUTHORIZED_ACCESS Endpoint '/etc/shadow' accessed by 10.0.0.99,"Review RBAC permissions, apply least privilege, and audit user session."
+2026-12-25 10:15:40,EDR/IDS,Malware Behavior,CRITICAL,2026-12-25 10:15:40 MALWARE_ALERT Suspicious executable 'payload.exe' detected on host WIN-01,"Quarantine affected host immediately, run full AV scan, and collect forensic artifacts."
